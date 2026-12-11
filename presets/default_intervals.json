@@ -1,0 +1,7 @@
+{
+  "focus_minutes": 25,
+  "short_break_minutes": 5,
+  "long_break_minutes": 15,
+  "cycles_before_long_break": 4,
+  "chime_volume": 0.65
+}
